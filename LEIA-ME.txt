@@ -1,0 +1,12 @@
+APP TREINO DA SEMANA — INSTALAÇÃO NO IPHONE 14
+
+Para criar o ícone na Tela de Início e usar a tela cheia, os arquivos desta pasta precisam estar publicados em um endereço HTTPS.
+
+1. Publique o conteúdo desta pasta em uma hospedagem HTTPS. Não basta abrir o HTML pelo app Arquivos nem enviar ao Google Drive: o Safari precisa abrir um site seguro.
+2. No iPhone, abra o endereço no Safari.
+3. Toque em Compartilhar e depois em Adicionar à Tela de Início. Se aparecer a opção, deixe “Abrir como app” ativada.
+4. Toque em Adicionar. O ícone Treino ficará na Tela de Início. Abra uma vez com internet; depois o app shell pode funcionar offline.
+
+A tela inicial mostra uma frase motivacional diferente em cada abertura e tem um botão para abrir a playlist no Spotify. Os registros do treino ficam neste navegador/dispositivo.
+
+Se a hospedagem for pública, qualquer pessoa com o endereço poderá abrir o app. A página não contém os dados pessoais de peso e altura.
